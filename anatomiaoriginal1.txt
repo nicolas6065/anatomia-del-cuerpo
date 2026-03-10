@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Anatomía para Dibujar</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background-color:#f4f4f4;
+    margin:0;
+}
+
+header{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+section{
+    padding:20px;
+    text-align:center;
+}
+
+img{
+    width:300px;
+    margin:10px;
+}
+
+footer{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Anatomía para Dibujar</h1>
+<p>Aprendiendo la estructura del cuerpo humano y animal para mejorar el dibujo.</p>
+</header>
+
+<!-- SECCIÓN 1 -->
+<section>
+<h2>Anatomía del cuerpo humano para dibujo</h2>
+
+<img src="https://i.pinimg.com/564x/ac/3a/f0/ac3af0aa7692e4b4398e79fc70d94e88.jpg">
+
+<p>
+La anatomía para dibujo es el estudio de la estructura del cuerpo humano
+con el objetivo de representarlo correctamente en ilustraciones y obras
+artísticas. Conocer la forma de los huesos y los músculos permite crear
+dibujos más realistas y proporcionales.
+</p>
+
+<p>
+Muchos artistas estudian el esqueleto humano para entender cómo se
+sostiene el cuerpo y cómo se mueve. El esqueleto funciona como la base
+sobre la cual se construyen los músculos y la forma externa del cuerpo.
+</p>
+
+<p>
+Aprender anatomía ayuda a dibujar figuras humanas con mayor precisión,
+mejorar las poses y comprender cómo se deforman los músculos cuando
+el cuerpo se mueve.
+</p>
+
+</section>
+
+<!-- SECCIÓN 2 -->
+<section>
+<h2>Anatomía de animales para dibujo</h2>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbeMAfoeK1koOPhxvotPErq1yL_4gs0p72kw&s">
+
+<p>
+La anatomía animal también es muy importante para los artistas que
+desean dibujar animales de manera realista. Cada especie tiene una
+estructura ósea y muscular diferente que influye en su forma y en
+su manera de moverse.
+</p>
+
+<p>
+Estudiar el esqueleto de los animales ayuda a comprender cómo se
+forman sus cuerpos y cómo se distribuyen las proporciones en sus
+patas, cabeza y torso.
+</p>
+
+<p>
+Muchos ilustradores y animadores practican dibujando esqueletos
+de animales antes de dibujar su forma completa, ya que esto facilita
+entender su estructura y movimiento.
+</p>
+
+</section>
+
+<!-- SECCIÓN 3 -->
+<section>
+<h2>Sistema muscular para dibujo</h2>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuckF26sT5loI4ye3-N4unIkfJyYa-1wYyyA&s">
+
+<p>
+El sistema muscular es una de las partes más importantes de la
+anatomía para artistas. Los músculos determinan la forma del cuerpo
+y cambian cuando el cuerpo se mueve o se flexiona.
+</p>
+
+<p>
+Cuando los artistas estudian los músculos, aprenden cómo se
+superponen y cómo afectan la forma externa del cuerpo. Esto permite
+crear dibujos con más volumen, profundidad y realismo.
+</p>
+
+<p>
+Practicar el dibujo del sistema muscular ayuda a comprender mejor
+las poses del cuerpo humano y permite representar figuras con
+movimientos más naturales.
+</p>
+
+</section>
+
+<footer>
+<p>© 2026 Página educativa sobre anatomía para dibujo, briyith florez </p>
+</footer>
+
+</body>
+</html>
